@@ -3,7 +3,7 @@
 A REST API built with **Node.js**, **Express.js**, and **MySQL** for managing departments and employees. Built as a Backend Developer Take-Home Assessment.
 
 ### Links
-* **Live GitHub Repository:** [https://github.com/Harsha-900/People_Hub](https://github.com/Harsha-900/People_Hub)
+* **Live GitHub Repository:** [https://github.com/Harsha-900/People-hub](https://github.com/Harsha-900/People-hub)
 * **Local Server API Base:** `http://localhost:3000`
 
 ## API Preview
