@@ -3,7 +3,7 @@
 A REST API built with **Node.js**, **Express.js**, and **MySQL** for managing departments and employees. Built as a Backend Developer Take-Home Assessment.
 
 ## API Preview
-![People Hub API Preview](api_preview.jpg)
+![People Hub API Preview]
 
 ---
 
