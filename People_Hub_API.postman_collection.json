@@ -62,7 +62,7 @@
             "url": { "raw": "{{baseUrl}}/employees", "host": ["{{baseUrl}}"], "path": ["employees"] },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"employeeCode\": \"EMP005\",\n  \"fullName\": \"Venkata Ramana\",\n  \"email\": \"venkata.ramana@example.com\",\n  \"mobile\": \"9876500000\",\n  \"departmentId\": 1,\n  \"designation\": \"QA Engineer\",\n  \"salary\": 45000,\n  \"status\": \"Active\"\n}"
+              "raw": "{\n  \"employeeCode\": \"EMP005\",\n  \"fullName\": \"Venkata Ramana\",\n  \"email\": \"venkata.ramana@gmail.com\",\n  \"mobile\": \"9876500000\",\n  \"departmentId\": 1,\n  \"designation\": \"QA Engineer\",\n  \"salary\": 45000,\n  \"status\": \"Active\"\n}"
             }
           }
         },

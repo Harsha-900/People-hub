@@ -2,8 +2,12 @@
 
 A REST API built with **Node.js**, **Express.js**, and **MySQL** for managing departments and employees. Built as a Backend Developer Take-Home Assessment.
 
+### Links
+* **Live GitHub Repository:** [https://github.com/Harsha-900/People_Hub](https://github.com/Harsha-900/People_Hub)
+* **Local Server API Base:** `http://localhost:3000`
+
 ## API Preview
-![People Hub API Preview]
+![People Hub API Preview](api_preview.jpg)
 
 ---
 
@@ -162,7 +166,7 @@ Import the provided Postman collection file `People_Hub_API.postman_collection.j
   {
     "employeeCode": "EMP005",
     "fullName": "Venkata Ramana",
-    "email": "venkata.ramana@example.com",
+    "email": "venkata.ramana@gmail.com",
     "mobile": "9876500000",
     "departmentId": 1,
     "designation": "QA Engineer",
@@ -193,7 +197,7 @@ Import the provided Postman collection file `People_Hub_API.postman_collection.j
         "id": 1,
         "employeeCode": "EMP001",
         "fullName": "Venkata Harsha Vardhan",
-        "email": "harsha.vardhan@example.com",
+        "email": "harsha.vardhan@gmail.com",
         "mobile": "9876543210",
         "departmentId": 1,
         "designation": "Software Engineer",
