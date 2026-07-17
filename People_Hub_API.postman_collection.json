@@ -62,7 +62,7 @@
             "url": { "raw": "{{baseUrl}}/employees", "host": ["{{baseUrl}}"], "path": ["employees"] },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"employeeCode\": \"EMP005\",\n  \"fullName\": \"Kiran Rao\",\n  \"email\": \"kiran.rao@example.com\",\n  \"mobile\": \"9876500000\",\n  \"departmentId\": 1,\n  \"designation\": \"QA Engineer\",\n  \"salary\": 45000,\n  \"status\": \"Active\"\n}"
+              "raw": "{\n  \"employeeCode\": \"EMP005\",\n  \"fullName\": \"Venkata Ramana\",\n  \"email\": \"venkata.ramana@example.com\",\n  \"mobile\": \"9876500000\",\n  \"departmentId\": 1,\n  \"designation\": \"QA Engineer\",\n  \"salary\": 45000,\n  \"status\": \"Active\"\n}"
             }
           }
         },
@@ -71,13 +71,13 @@
           "request": {
             "method": "GET",
             "url": {
-              "raw": "{{baseUrl}}/employees?page=1&limit=10&search=kiran&departmentId=1&status=Active",
+              "raw": "{{baseUrl}}/employees?page=1&limit=10&search=ramana&departmentId=1&status=Active",
               "host": ["{{baseUrl}}"],
               "path": ["employees"],
               "query": [
                 { "key": "page", "value": "1" },
                 { "key": "limit", "value": "10" },
-                { "key": "search", "value": "kiran" },
+                { "key": "search", "value": "ramana" },
                 { "key": "departmentId", "value": "1" },
                 { "key": "status", "value": "Active" }
               ]

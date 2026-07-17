@@ -46,7 +46,7 @@ INSERT INTO departments (departmentName) VALUES
 INSERT INTO employees
 (employeeCode, fullName, email, mobile, departmentId, designation, salary, status)
 VALUES
-('EMP001', 'Aarav Sharma', 'aarav.sharma@example.com', '9876543210', 1, 'Software Engineer', 55000.00, 'Active'),
-('EMP002', 'Priya Nair', 'priya.nair@example.com', '9876543211', 1, 'Senior Software Engineer', 85000.00, 'Active'),
-('EMP003', 'Rahul Verma', 'rahul.verma@example.com', '9876543212', 2, 'HR Executive', 40000.00, 'Active'),
-('EMP004', 'Sneha Iyer', 'sneha.iyer@example.com', '9876543213', 3, 'Finance Analyst', 48000.00, 'Inactive');
+('EMP001', 'Venkata Harsha Vardhan', 'harsha.vardhan@example.com', '9876543210', 1, 'Software Engineer', 55000.00, 'Active'),
+('EMP002', 'Anusha Reddy', 'anusha.reddy@example.com', '9876543211', 1, 'Senior Software Engineer', 85000.00, 'Active'),
+('EMP003', 'Srinivas Rao', 'srinivas.rao@example.com', '9876543212', 2, 'HR Executive', 40000.00, 'Active'),
+('EMP004', 'Sai Lakshmi', 'sai.lakshmi@example.com', '9876543213', 3, 'Finance Analyst', 48000.00, 'Inactive');

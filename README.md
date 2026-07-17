@@ -161,8 +161,8 @@ Import the provided Postman collection file `People_Hub_API.postman_collection.j
   ```json
   {
     "employeeCode": "EMP005",
-    "fullName": "Kiran Rao",
-    "email": "kiran.rao@example.com",
+    "fullName": "Venkata Ramana",
+    "email": "venkata.ramana@example.com",
     "mobile": "9876500000",
     "departmentId": 1,
     "designation": "QA Engineer",
@@ -192,8 +192,8 @@ Import the provided Postman collection file `People_Hub_API.postman_collection.j
       {
         "id": 1,
         "employeeCode": "EMP001",
-        "fullName": "Aarav Sharma",
-        "email": "aarav.sharma@example.com",
+        "fullName": "Venkata Harsha Vardhan",
+        "email": "harsha.vardhan@example.com",
         "mobile": "9876543210",
         "departmentId": 1,
         "designation": "Software Engineer",
